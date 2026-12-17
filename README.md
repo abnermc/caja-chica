@@ -105,7 +105,9 @@ caja-chica/
    ```
 4. **Acceder a la aplicación:**
    - Web: `http://localhost:8080`
-   - Base de datos MariaDB: `127.0.0.1:3307` (base de datos `caja_chica_demo`, configurada en `docker-compose.yml`)
+   - Base de datos MariaDB: `127.0.0.1:3307` (base de datos `caja_chica_demo`, inicializada automáticamente con `database/schema.sql` y `database/seed_demo.sql` en el primer arranque).
+   - **Usuarios demo incluidos** *(contraseña para todos: `demo1234`)*:
+     `solicitante`, `jefatura`, `contabilidad`, `control`, `gerencia` y `tesoreria` (incluye permisos de administrador y generación de TXT BBVA/BCP).
 
 ---
 
