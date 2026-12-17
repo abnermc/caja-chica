@@ -121,5 +121,9 @@ caja-chica/
 ---
 
 ## Capturas de Pantalla
+<img width="1892" height="896" alt="cap-trabajador" src="https://github.com/user-attachments/assets/a147aa3f-e4a1-48f3-87cf-0ef84cb32c11" />
+<img width="1845" height="886" alt="cap-resumen" src="https://github.com/user-attachments/assets/326092cd-7b14-4fdd-bb31-e057de302f28" />
+<img width="1867" height="896" alt="cap-verificacion" src="https://github.com/user-attachments/assets/2ab9f2c8-4497-481f-a1a3-2a045d0456f2" />
+<img width="1875" height="900" alt="cap-vistaprevia" src="https://github.com/user-attachments/assets/5afea439-e400-4326-aebf-c2b495938dcf" />
+<img width="891" height="1600" alt="movil" src="https://github.com/user-attachments/assets/ffde44e4-9419-4196-bc7e-0230df924876" />
 
-> _Espacio reservado para agregar capturas con datos de demostración en `docs/screenshots/` (Bandeja de aprobaciones, Rendición de resumen, Pagos Bancarios BBVA/BCP y Vista móvil)._
