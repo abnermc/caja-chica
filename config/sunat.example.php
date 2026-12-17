@@ -4,19 +4,11 @@
 // Copiar este archivo como `config/sunat.php` (ignorado por Git) y completar las claves reales.
 return [
     'empresas' => [
-        '20482204440' => [ // T-SOLUCIONA
+        '20100000001' => [ // EMPRESA DEMO A
             'client_id'     => '',
             'client_secret' => '',
         ],
-        '20606667818' => [ // PILSAC
-            'client_id'     => '',
-            'client_secret' => '',
-        ],
-        '20602405428' => [ // GRUPO T-SOLUCIONA
-            'client_id'     => '',
-            'client_secret' => '',
-        ],
-        '20607694550' => [ // X-TERNA
+        '20100000002' => [ // EMPRESA DEMO B
             'client_id'     => '',
             'client_secret' => '',
         ],

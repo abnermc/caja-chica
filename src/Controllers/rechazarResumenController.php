@@ -3,7 +3,7 @@ require_once __DIR__ . '/../Negocio/auth.php';
 requiereSesion();
 
 require_once __DIR__ . '/../Negocio/aprobaciones.php';
-require_once __DIR__ . '/..//Negocio/notificacionCorreo.php';
+require_once __DIR__ . '/../Negocio/notificacionCorreo.php';
 
 $resumenId = (int)($_POST['resumen_id'] ?? 0);
 $motivo = trim($_POST['motivo'] ?? '');

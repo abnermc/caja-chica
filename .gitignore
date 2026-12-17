@@ -6,6 +6,7 @@ cookies.txt
 
 # 2. Base de datos y backups
 /backups/
+/extras/
 /storage/**/*.sql
 
 # 3. Archivos subidos por los usuarios (mantener carpetas, ignorar archivos)

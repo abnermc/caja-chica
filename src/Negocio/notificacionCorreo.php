@@ -5,7 +5,6 @@ require_once __DIR__ . '/../Datos/cargos.php';
 require_once __DIR__ . '/../Datos/nivelAprobacion.php';
 require_once __DIR__ . '/exportarPdf.php';
 require_once __DIR__ . '/correo.php';
-require_once __DIR__ . '/../../config/correo.php';
 require_once __DIR__ . '/../Datos/trabajadores.php';
 
 function notificar(int $resumenId, string $accion, ?int $exceptoUsuarioId = null): void

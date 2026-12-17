@@ -6,7 +6,16 @@ use PHPMailer\PHPMailer\SMTP;
 require_once __DIR__ . '/../../vendor/PHPMAILER/src/Exception.php';
 require_once __DIR__ . '/../../vendor/PHPMAILER/src/PHPMailer.php';
 require_once __DIR__ . '/../../vendor/PHPMAILER/src/SMTP.php';
-require_once __DIR__ . '/../../config/correo.php';
+
+$rutaConfigCorreo = __DIR__ . '/../../config/correo.php';
+if (is_file($rutaConfigCorreo)) {
+    require_once $rutaConfigCorreo;
+} elseif (!function_exists('obtenerConfiguracionCorreo')) {
+    function obtenerConfiguracionCorreo(): array
+    {
+        return ['activo' => false];
+    }
+}
 
 function registrarLogCorreo(array $datos): void
 {

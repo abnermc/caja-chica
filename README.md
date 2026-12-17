@@ -91,13 +91,14 @@ caja-chica/
 ### Pasos
 1. **Clonar el repositorio:**
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/abnermc/caja-chica.git
    cd caja-chica
    ```
 2. **Configurar archivos locales (opcional para integraciones externas):**
    - Copiar `config/ruc.example.php` → `config/ruc.php`
    - Copiar `config/sunat.example.php` → `config/sunat.php`
-   - Revisar `config/correo.php` y `config/database.php` (en Docker, `database.php` toma las variables de entorno definidas en `docker-compose.yml`).
+   - Copiar `config/correo.example.php` → `config/correo.php` (si no se crea, las notificaciones SMTP quedan desactivadas automáticamente)
+   - En Docker, `config/database.php` toma las variables de entorno definidas en `docker-compose.yml`.
 3. **Levantar los contenedores:**
    ```bash
    docker compose up -d --build

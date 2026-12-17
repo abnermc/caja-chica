@@ -16,11 +16,16 @@ function obtenerConexionTs(): PDO
 
     try {
         $pdoTs = new PDO($dsn, $usuario, $password, [
-            PDO::ATTR_ERRMODE => PDO:: ERRMODE_EXCEPTION,
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
         ]);
         return $pdoTs;
     } catch (PDOException $e) {
-        die('Error de conexión a la base de datos de TS' . $e->getMessage());
+        error_log('[DB_TS] Error de conexión a la base de datos externa: ' . $e->getMessage());
+        http_response_code(500);
+        $esLocal = (getenv('APP_ENV') ?: '') === 'local';
+        die($esLocal
+            ? 'Error de conexión a la base de datos externa: ' . htmlspecialchars($e->getMessage(), ENT_QUOTES, 'UTF-8')
+            : 'No se pudo conectar con el servicio de base de datos externa.');
     }
 }

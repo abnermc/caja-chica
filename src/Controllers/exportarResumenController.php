@@ -23,6 +23,7 @@ try {
     $pdf = generarPdfResumen($resumenId);
 } catch (RuntimeException $e) {
     http_response_code(422);
+    header('Content-Type: text/plain; charset=UTF-8');
     die($e->getMessage());
 }
 if ($pdf === null) {
